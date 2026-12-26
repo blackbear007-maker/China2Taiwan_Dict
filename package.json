@@ -14,5 +14,8 @@
     "testEnvironment": "jsdom",
     "setupFiles": ["<rootDir>/tests/setup.js"],
     "testMatch": ["<rootDir>/tests/**/*.test.js"]
+  },
+  "overrides": {
+    "parse5": "8.1.1"
   }
 }
